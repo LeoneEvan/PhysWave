@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TensorFlow / Training artifacts
+*.h5
+*.weights.h5
+*.keras
+*.ckpt*
+checkpoint
+logs/
+events.out.tfevents.*
+
+# Data (too large for git)
+dataset/
+Dataset/
+*.csv
+
+# Results
+results*/
+*.png
+*.jpg
+*.json
+!package.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Misc
+*.log
+*.zip
